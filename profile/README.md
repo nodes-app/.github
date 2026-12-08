@@ -1,3 +1,6 @@
+> [!NOTE]
+> We recently changed the org name from nodes-app to werk-42 make sure to update your pointers (we wont do it again big promise sorry for the inconvenience)
+
 <div align="center">
 
 <a href="https://www.werk-42.eu">
@@ -37,38 +40,5 @@ The editor you type into in Nodes, as a Swift package for any Mac app: native Ap
 <a href="https://github.com/nodes-app/swift-markdown-engine"><img src="https://raw.githubusercontent.com/nodes-app/.github/main/profile/assets/star-history.svg" alt="Stars on GitHub for swift-markdown-engine" width="840" /></a>
 
 [github.com/nodes-app/swift-markdown-engine](https://github.com/nodes-app/swift-markdown-engine) · [werk-42.eu/projects/swift-markdown-engine](https://www.werk-42.eu/projects/swift-markdown-engine/)
-
-## Team
-
-<div align="center">
-
-<table>
-  <tr>
-    <td align="center" width="180">
-      <a href="https://github.com/Nicolas-Py">
-        <img src="https://raw.githubusercontent.com/nodes-app/.github/main/profile/assets/avatar-nico.png" width="80" alt="Nico"><br>
-        <sub><b>Nico</b></sub>
-      </a><br>
-      <sub>@Nicolas-Py</sub><br>
-      <sub>Munich · TUM</sub>
-    </td>
-    <td align="center" width="180">
-      <a href="https://github.com/luca-chen198">
-        <img src="https://raw.githubusercontent.com/nodes-app/.github/main/profile/assets/avatar-luca.png" width="80" alt="Luca"><br>
-        <sub><b>Luca</b></sub>
-      </a><br>
-      <sub>@luca-chen198</sub><br>
-      <sub>Munich · LMU</sub>
-    </td>
-    <td align="center" width="180">
-      <a href="https://github.com/xandaaaa">
-        <img src="https://raw.githubusercontent.com/nodes-app/.github/main/profile/assets/avatar-xander.png" width="80" alt="Xander"><br>
-        <sub><b>Xander</b></sub>
-      </a><br>
-      <sub>@xandaaaa</sub><br>
-      <sub>Zurich · ETH</sub>
-    </td>
-  </tr>
-</table>
 
 </div>
